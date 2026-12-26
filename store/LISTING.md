@@ -11,14 +11,14 @@ Dark & Black
 ```
 彩度を抑えたグラファイトブルーの、落ち着いたダークテーマです。
 
-テキストエディタ elecxzy の配色「Slate Dark」を、そのまま Chrome に移しました。枠はグラファイトブルー、ツールバーと新しいタブはそれより暗い青灰色です。真っ黒と真っ白を避け、色を青系だけに絞っているので、長い時間使っても目に刺さりません。
+枠はグラファイトブルー、ツールバーと新しいタブはそれより暗い青灰色です。真っ黒と真っ白を避け、色を青系だけに絞っているので、長い時間使っても目に刺さりません。
 
 ・色だけのテーマです。権限は使わず、データも集めません
 ・シークレットウィンドウと、ウェブページの中の色は変わりません
 
 対になる「elecxzy Slate Light Theme」もあります。
 
-elecxzy: https://github.com/kurouna/elecxzy
+https://github.com/kurouna/elecxzy-slate-dark-theme
 ```
 
 ## 詳しい説明 (英語)
@@ -26,14 +26,14 @@ elecxzy: https://github.com/kurouna/elecxzy
 ```
 A calm dark theme in low-saturation graphite blue.
 
-It brings the "Slate Dark" colors of the elecxzy text editor to Chrome. The frame is graphite blue; the toolbar and the New Tab page are a darker blue-gray. It avoids pure black and pure white and keeps to a single blue hue, so it stays easy on the eyes over long sessions.
+The frame is graphite blue; the toolbar and the New Tab page are a darker blue-gray. It avoids pure black and pure white and keeps to a single blue hue, so it stays easy on the eyes over long sessions.
 
 - Colors only: no permissions, no data collection
 - Incognito windows and colors inside web pages do not change
 
 A matching "elecxzy Slate Light Theme" is also available.
 
-elecxzy: https://github.com/kurouna/elecxzy
+https://github.com/kurouna/elecxzy-slate-dark-theme
 ```
 
 ## 画像
